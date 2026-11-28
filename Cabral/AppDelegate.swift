@@ -25,7 +25,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
 
     func application(_ application: NSApplication, open urls: [URL]) {
         let sender = Self.senderName()
-        for url in urls where ["http", "https"].contains(url.scheme?.lowercased()) {
+        for url in urls where OpenRequest.accepts(url) {
             links.handle(.init(url: url, sender: sender))
         }
     }

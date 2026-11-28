@@ -87,6 +87,14 @@ nonisolated enum Domain {
     }
 }
 
+nonisolated enum OpenRequest {
+    /// What Cabral forwards: web links, plus local files it receives as the default browser
+    /// (macOS hands the default browser `.html` files too). Other schemes are ignored.
+    static func accepts(_ url: URL) -> Bool {
+        url.isFileURL || ["http", "https"].contains(url.scheme?.lowercased())
+    }
+}
+
 nonisolated enum LinkUnwrapper {
     /// Redirect pages that carry the real destination in a query parameter
     /// (Teams/Outlook Safe Links, Google result redirects).
