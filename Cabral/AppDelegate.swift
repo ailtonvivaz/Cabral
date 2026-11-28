@@ -44,7 +44,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
         // picker, since the pointer has nothing to do with the link.
         let airDrop = app?.bundleIdentifier == "com.apple.sharingd"
         let sender = airDrop ? String(localized: "AirDrop") : app?.localizedName
-        for url in urls where ["http", "https"].contains(url.scheme?.lowercased()) {
+        for url in urls where OpenRequest.accepts(url) {
             links.handle(.init(url: url, sender: sender, atPointer: !airDrop))
         }
     }

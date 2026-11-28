@@ -9,9 +9,9 @@ struct PickerView: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 14) {
             VStack(alignment: .leading, spacing: 2) {
-                Text(model.host.isEmpty ? model.link.url.absoluteString : model.host)
+                Text(model.title)
                     .font(.headline)
-                Text(model.link.url.absoluteString)
+                Text(model.detail)
                     .font(.caption)
                     .foregroundStyle(.secondary)
                     .lineLimit(1)

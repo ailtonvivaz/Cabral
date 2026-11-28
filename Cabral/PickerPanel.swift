@@ -19,6 +19,17 @@ final class PickerModel {
         self.host = host
         self.browsers = browsers
     }
+
+    /// Headline: the host, or the file name for a local file.
+    var title: String {
+        if link.url.isFileURL { return link.url.lastPathComponent }
+        return host.isEmpty ? link.url.absoluteString : host
+    }
+
+    /// Full URL, or the plain path for a local file.
+    var detail: String {
+        link.url.isFileURL ? link.url.path(percentEncoded: false) : link.url.absoluteString
+    }
 }
 
 /// Borderless, non-activating panel: becomes key (receives keyboard) without

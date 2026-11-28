@@ -40,6 +40,8 @@ page itself; it only decides, then hands the URL over.
   - <kbd>1</kbd>–<kbd>9</kbd> pick a browser, <kbd>←</kbd>/<kbd>→</kbd> then <kbd>Return</kbd>
     also work, <kbd>Esc</kbd> or a click elsewhere cancels.
   - "Always use for &lt;host&gt;" turns the choice into a rule.
+- Local HTML files opened with the default browser (double-click in Finder, links from other
+  apps) are forwarded too, following the **Others** fallback, since files have no domain.
 - Links that arrive together are queued and handled one at a time.
 - Unwraps Microsoft Teams, Outlook Safe Links and Google result redirects (`google.com/url?q=…`)
   before routing, so rules apply to the real destination.
