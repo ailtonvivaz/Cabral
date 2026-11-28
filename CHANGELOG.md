@@ -6,11 +6,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+- Handoff: a web page handed off from another device (such as Safari on iPhone) now opens through Cabral's rules instead of always in Safari.
+- Links received by AirDrop show "AirDrop" as the sender and open the picker centered on screen.
+- Cabral can be chosen to open `.xhtml` files (Open With / Get Info); macOS does not hand these to the default browser on its own.
+
 ### Fixed
 - Local `.html` files opened from Finder or other apps now reach a browser. As the default browser Cabral also receives them, but it used to drop anything that wasn't an http/https link. Files go to the **Others** fallback (domain rules don't apply) and the picker shows the file name.
-
-### Added
-- Cabral can be chosen to open `.xhtml` files (Open With / Get Info); macOS does not hand these to the default browser on its own.
 
 ## [0.1.0] - 2026-10-27
 
