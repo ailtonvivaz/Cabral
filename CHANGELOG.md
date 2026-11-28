@@ -6,6 +6,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.2.0] - 2026-11-28
+
 ### Added
 - Handoff: a web page handed off from another device (such as Safari on iPhone) now opens through Cabral's rules instead of always in Safari.
 - Links received by AirDrop show "AirDrop" as the sender and open the picker centered on screen.
@@ -30,5 +32,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Unit tests for domain matching, routing, link unwrapping and config coding.
 - Signed (Developer ID) and notarized DMG with a SHA-256 checksum.
 
-[Unreleased]: https://github.com/ailtonvivaz/Cabral/compare/v0.1.0...HEAD
+[Unreleased]: https://github.com/ailtonvivaz/Cabral/compare/v0.2.0...HEAD
+[0.2.0]: https://github.com/ailtonvivaz/Cabral/compare/v0.1.0...v0.2.0
 [0.1.0]: https://github.com/ailtonvivaz/Cabral/releases/tag/v0.1.0
